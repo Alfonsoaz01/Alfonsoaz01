@@ -1,6 +1,6 @@
 # Hey, I'm Alfonso 
 
-Partner Solutions Architect @ AWS | Building with AI & Cloud
+Applied AI @ Salesforce | Building with AI & Cloud
 
 I ship things. Currently obsessed with agentic AI, voice interfaces, and making LLMs actually useful in production.
 
